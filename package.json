@@ -1,0 +1,29 @@
+{
+  "name": "crystal-cascade",
+  "version": "1.0.0",
+  "description": "Match-3 playable ad (Phaser 3 + TypeScript) with A/B variants and 8 ad-network exports",
+  "scripts": {
+    "dev": "vite",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "build:a": "VARIANT=A vite build",
+    "build:b": "VARIANT=B vite build",
+    "build": "npm run typecheck && npm test && npm run build:a && npm run build:b",
+    "package": "python3 tools/package.py"
+  },
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vite": "^6.4.6",
+    "vite-plugin-singlefile": "^2.3.4",
+    "vitest": "^3.2.7",
+    "esbuild": "^0.25.0",
+    "fflate": "^0.8.2"
+  },
+  "dependencies": {
+    "phaser": "^3.90.0"
+  },
+  "private": true,
+  "type": "module",
+  "author": "Fikriye Surer"
+}
